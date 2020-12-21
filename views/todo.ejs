@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="box" id="heading">
+    <h1><%= variable %> </h1>
+  </div>
+
+  <div class="box">
+
+    <% items.forEach(element => { %>
+    <form action="<%= listId%>" method="post">
+      <input type="hidden" name="listIdDeletion" value="<%= listId%>">
+      <% element.item.forEach(individualItem => {  %>
+      <div class="item">
+        <input type="checkbox" name="checkList" value="<%= individualItem._id %>" onchange="this.form.submit()">
+        
+        <p><%= individualItem.task %> </p>
+      </div>
+      <% });%>
+    </form>
+    <% });%>
+
+    <form class="item" action="<%= listId%>" method="post">
+      <input type="text" placeholder="enter yout item" name="item" placeholder="New item" autocomplete="off">
+
+      <button type="submit" name="listName" value="<%= listId%>">+</button>
+    </form>
+  </div>
+
+</body>
+
+</html>
