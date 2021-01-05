@@ -103,9 +103,9 @@ const defaultItems = [item1, item2];
  */
 app.set("view engine", "ejs");
 
-app.get('/favicon.ico', (req, res) => res.status(204));
+// app.get('/favicon.ico', (req, res) => res.status(204));
 
-
+// app.use('/book.jpg', express.static('images/book.jpg'));
 
 app.get('/', (req, res) => {
   res.redirect('/' + makeid(30))

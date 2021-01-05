@@ -4,7 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Kaamkaajj</title>
+  <link rel="icon" href="/images/todo-list.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -29,7 +30,7 @@
     <% });%>
 
     <form class="item" action="<%= listId%>" method="post">
-      <input type="text" placeholder="enter yout item" name="item" placeholder="New item" autocomplete="off">
+      <input type="text" placeholder="enter yout item" name="item" placeholder="New item" autocomplete="off" required >
 
       <button type="submit" name="listName" value="<%= listId%>">+</button>
     </form>
