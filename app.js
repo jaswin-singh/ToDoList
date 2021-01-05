@@ -220,6 +220,6 @@ app.post("/:listId", async (req, res) => {
 
 });
 
-app.listen(3000 || process.env.PORT, () => {
+app.listen(3000 || process.env.PORT, "0.0.0.0",() => {
   console.log("Server Started");
 })
